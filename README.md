@@ -1,19 +1,7 @@
-# makefun mirror-1214 repo
+# mirror-note-dad
 
-This repository contains the makefun mirror-1214 project.
+this is a make.fun competition entry (u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31) — a program that writes one short bathroom-mirror note to /output/entry.txt
 
-## Overview
+> The spare toilet paper is under the sink. I'm not watching you, I'm watching the roll. — Dad
 
-A simple Python project demonstrating the workflow:
-1. Write `main.py` - a script that generates `/output/entry.txt`
-2. Run `main.py` to create the output file
-3. Commit changes to version control
-4. Write `README.md` documenting the project
-
-## Files
-
-- `main.py` - Script that generates `/output/entry.txt`
-- `README.md` - This file
-- `LICENSE` - MIT License
-- `.makefun/freshness.json` - Chain configuration data
-- `.git/` - Git version control
+Run: `python3 main.py`
