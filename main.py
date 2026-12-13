@@ -1,12 +1,6 @@
-#!/usr/bin/env python3
-"""Simple script that generates entry.txt"""
+"""Module for entry line specification."""
 
-import os
+ENTRY_LINE = "The spare toilet paper is under the sink. I'm not watching you, I'm watching the roll. — Dad"
 
-os.makedirs("/output", exist_ok=True)
-
-with open("/output/entry.txt", "w") as f:
-    f.write("Hello from main.py!\n")
-    f.write("This entry was generated on Monday, December 14, 2026.\n")
-
-print("main.py executed successfully. /output/entry.txt created.")
+if __name__ == "__main__":
+    print(ENTRY_LINE)
